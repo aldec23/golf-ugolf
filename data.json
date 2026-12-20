@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:00:09.304Z",
+  "generatedAt": "2026-12-20T18:00:10.664Z",
   "events": [
     {
       "iso": "2026-12-20",
@@ -50,8 +50,8 @@
       "iso": "2026-12-20",
       "start": "16:00",
       "end": "17:00",
-      "status": "full",
-      "participants": "8/8",
+      "status": "almost",
+      "participants": "7/8",
       "title": "All 4U Putting",
       "coach": "Kenan D"
     },
@@ -59,8 +59,8 @@
       "iso": "2026-12-20",
       "start": "17:00",
       "end": "18:00",
-      "status": "full",
-      "participants": "8/8",
+      "status": "almost",
+      "participants": "7/8",
       "title": "All 4U Approches",
       "coach": "Kenan D"
     },
@@ -122,8 +122,8 @@
       "iso": "2026-12-22",
       "start": "17:00",
       "end": "18:00",
-      "status": "almost",
-      "participants": "7/8",
+      "status": "ok",
+      "participants": "6/8",
       "title": "All 4U Putting",
       "coach": "Kenan D"
     },
@@ -131,8 +131,8 @@
       "iso": "2026-12-22",
       "start": "18:00",
       "end": "19:00",
-      "status": "full",
-      "participants": "8/8",
+      "status": "almost",
+      "participants": "7/8",
       "title": "All 4U Mise en jeu",
       "coach": "Kenan D"
     },
@@ -257,8 +257,8 @@
       "iso": "2027-01-03",
       "start": "14:00",
       "end": "15:00",
-      "status": "ok",
-      "participants": "6/8",
+      "status": "almost",
+      "participants": "7/8",
       "title": "All 4U Approches",
       "coach": "Guillaume P"
     },
@@ -357,7 +357,7 @@
       "start": "12:00",
       "end": "13:00",
       "status": "ok",
-      "participants": "0/6",
+      "participants": "1/6",
       "title": "PERF Trick shot aux approches",
       "coach": "Kenan D"
     },
@@ -375,7 +375,7 @@
       "start": "14:00",
       "end": "15:00",
       "status": "ok",
-      "participants": "2/6",
+      "participants": "3/6",
       "title": "Parcours 1h",
       "coach": "Kenan D"
     },
@@ -384,7 +384,7 @@
       "start": "16:30",
       "end": "17:30",
       "status": "ok",
-      "participants": "2/8",
+      "participants": "3/8",
       "title": "All 4U Swing-fers",
       "coach": "Guillaume P"
     },
