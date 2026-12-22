@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:00:08.751Z",
+  "generatedAt": "2026-12-22T18:00:08.114Z",
   "events": [
     {
       "iso": "2026-12-22",
@@ -23,8 +23,8 @@
       "iso": "2026-12-22",
       "start": "18:00",
       "end": "19:00",
-      "status": "almost",
-      "participants": "7/8",
+      "status": "full",
+      "participants": "8/8",
       "title": "All 4U Mise en jeu",
       "coach": "Kenan D"
     },
@@ -32,8 +32,8 @@
       "iso": "2026-12-23",
       "start": "11:00",
       "end": "12:00",
-      "status": "almost",
-      "participants": "5/6",
+      "status": "ok",
+      "participants": "4/6",
       "title": "PERF Putter en mode sniper",
       "coach": "Kenan D"
     },
@@ -96,7 +96,7 @@
       "start": "14:00",
       "end": "15:00",
       "status": "booked",
-      "participants": "6/8",
+      "participants": "7/8",
       "title": "All 4U Swing-fers",
       "coach": "Guillaume P"
     },
@@ -131,8 +131,8 @@
       "iso": "2027-01-03",
       "start": "11:00",
       "end": "12:00",
-      "status": "almost",
-      "participants": "7/8",
+      "status": "full",
+      "participants": "8/8",
       "title": "All 4U Swing-fers",
       "coach": "Guillaume P"
     },
@@ -140,8 +140,8 @@
       "iso": "2027-01-03",
       "start": "12:00",
       "end": "13:00",
-      "status": "almost",
-      "participants": "5/6",
+      "status": "full",
+      "participants": "6/6",
       "title": "Parcours 1h",
       "coach": "Guillaume P"
     },
@@ -258,7 +258,7 @@
       "start": "14:00",
       "end": "15:00",
       "status": "ok",
-      "participants": "4/8",
+      "participants": "5/8",
       "title": "All 4U Mise en jeu",
       "coach": "Guillaume P"
     },
@@ -402,7 +402,7 @@
       "start": "13:00",
       "end": "14:00",
       "status": "ok",
-      "participants": "5/8",
+      "participants": "6/8",
       "title": "All 4U Mise en jeu",
       "coach": "Kenan D"
     },
@@ -410,8 +410,8 @@
       "iso": "2027-01-12",
       "start": "14:00",
       "end": "15:00",
-      "status": "almost",
-      "participants": "5/6",
+      "status": "full",
+      "participants": "6/6",
       "title": "Parcours 1h",
       "coach": "Kenan D"
     },
@@ -420,7 +420,7 @@
       "start": "15:00",
       "end": "16:00",
       "status": "ok",
-      "participants": "4/8",
+      "participants": "5/8",
       "title": "All 4U Approche lobée / bunker",
       "coach": "Kenan D"
     },
