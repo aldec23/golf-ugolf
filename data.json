@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:00:09.136Z",
+  "generatedAt": "2026-12-22T11:00:08.751Z",
   "events": [
     {
       "iso": "2026-12-22",
@@ -87,7 +87,7 @@
       "start": "11:00",
       "end": "12:00",
       "status": "booked",
-      "participants": "5/6",
+      "participants": "6/6",
       "title": "Parcours 1h",
       "coach": "Guillaume P"
     },
@@ -140,8 +140,8 @@
       "iso": "2027-01-03",
       "start": "12:00",
       "end": "13:00",
-      "status": "ok",
-      "participants": "4/6",
+      "status": "almost",
+      "participants": "5/6",
       "title": "Parcours 1h",
       "coach": "Guillaume P"
     },
@@ -204,7 +204,7 @@
       "start": "14:00",
       "end": "15:00",
       "status": "ok",
-      "participants": "3/8",
+      "participants": "4/8",
       "title": "All 4U Approche lobée / bunker",
       "coach": "Guillaume P"
     },
@@ -231,7 +231,7 @@
       "start": "10:00",
       "end": "11:00",
       "status": "ok",
-      "participants": "4/8",
+      "participants": "5/8",
       "title": "All 4U Approches",
       "coach": "Guillaume P"
     },
@@ -240,7 +240,7 @@
       "start": "11:00",
       "end": "12:00",
       "status": "ok",
-      "participants": "2/6",
+      "participants": "3/6",
       "title": "Parcours 1h",
       "coach": "Guillaume P"
     },
@@ -312,7 +312,7 @@
       "start": "11:00",
       "end": "12:00",
       "status": "booked",
-      "participants": "7/8",
+      "participants": "8/8",
       "title": "All 4U Mise en jeu",
       "coach": "Kenan D"
     },
@@ -321,7 +321,7 @@
       "start": "12:00",
       "end": "13:00",
       "status": "booked",
-      "participants": "4/6",
+      "participants": "5/6",
       "title": "Parcours 1h",
       "coach": "Kenan D"
     },
@@ -383,8 +383,8 @@
       "iso": "2027-01-11",
       "start": "17:00",
       "end": "18:00",
-      "status": "almost",
-      "participants": "7/8",
+      "status": "full",
+      "participants": "8/8",
       "title": "All 4U Putting",
       "coach": "Kenan D"
     },
@@ -392,8 +392,8 @@
       "iso": "2027-01-11",
       "start": "18:00",
       "end": "19:00",
-      "status": "almost",
-      "participants": "7/8",
+      "status": "full",
+      "participants": "8/8",
       "title": "All 4U Swing-fers",
       "coach": "Kenan D"
     },
@@ -402,7 +402,7 @@
       "start": "13:00",
       "end": "14:00",
       "status": "ok",
-      "participants": "4/8",
+      "participants": "5/8",
       "title": "All 4U Mise en jeu",
       "coach": "Kenan D"
     },
@@ -410,8 +410,8 @@
       "iso": "2027-01-12",
       "start": "14:00",
       "end": "15:00",
-      "status": "ok",
-      "participants": "4/6",
+      "status": "almost",
+      "participants": "5/6",
       "title": "Parcours 1h",
       "coach": "Kenan D"
     },
