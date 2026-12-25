@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:00:09.301Z",
+  "generatedAt": "2026-12-25T11:00:08.893Z",
   "events": [
     {
       "iso": "2027-01-02",
@@ -231,7 +231,7 @@
       "start": "18:00",
       "end": "19:00",
       "status": "ok",
-      "participants": "2/6",
+      "participants": "4/6",
       "title": "PERF Trick shot aux approches",
       "coach": "Kenan D"
     },
