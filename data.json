@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:28:37.162Z",
+  "generatedAt": "2026-12-26T18:00:08.463Z",
   "events": [
     {
       "iso": "2027-01-02",
@@ -86,8 +86,8 @@
       "iso": "2027-01-03",
       "start": "14:00",
       "end": "15:00",
-      "status": "almost",
-      "participants": "7/8",
+      "status": "full",
+      "participants": "8/8",
       "title": "All 4U Approches",
       "coach": "Guillaume P"
     },
@@ -222,7 +222,7 @@
       "start": "17:00",
       "end": "18:00",
       "status": "ok",
-      "participants": "1/8",
+      "participants": "2/8",
       "title": "All 4U Putting",
       "coach": "Kenan D"
     },
